@@ -38,3 +38,7 @@ Bot: Goodbye! Have a nice day.
 ```
 Internship Task
 CodeAlpha Python Programming Internship — Task 4
+
+---
+**Built by Muneeza Khan** — WordPress, Shopify & AI Solutions Developer
+🔗 Portfolio: https://muneeza-khan.vercel.app/
